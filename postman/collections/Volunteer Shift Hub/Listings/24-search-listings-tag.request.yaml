@@ -1,0 +1,8 @@
+$kind: http-request
+name: '24 Search listings tag=Outdoor (200)'
+url: 'http://localhost:8080/api/listings/search?tag=Outdoor'
+method: GET
+queryParams:
+  - key: tag
+    value: 'Outdoor'
+order: 24000

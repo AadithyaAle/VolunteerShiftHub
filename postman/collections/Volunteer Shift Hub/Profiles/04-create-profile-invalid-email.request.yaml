@@ -1,0 +1,14 @@
+$kind: http-request
+name: '04 Create profile - invalid email (400)'
+url: 'http://localhost:8080/api/profiles'
+method: POST
+body:
+  type: json
+  content: |-
+    {
+      "organizationName": "River Cleanup Collective",
+      "contactEmail": "not-an-email",
+      "mission": "Organizes riverside cleanups",
+      "causes": ["environment"]
+    }
+order: 4000

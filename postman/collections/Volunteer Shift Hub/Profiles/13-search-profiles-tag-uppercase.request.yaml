@@ -1,0 +1,8 @@
+$kind: http-request
+name: '13 Search profiles tag=ENVIRONMENT (200)'
+url: 'http://localhost:8080/api/profiles/search?tag=ENVIRONMENT'
+method: GET
+queryParams:
+  - key: tag
+    value: 'ENVIRONMENT'
+order: 13000

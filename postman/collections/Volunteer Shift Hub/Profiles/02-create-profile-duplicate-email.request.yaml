@@ -1,0 +1,14 @@
+$kind: http-request
+name: '02 Create profile - duplicate email, different case (409)'
+url: 'http://localhost:8080/api/profiles'
+method: POST
+body:
+  type: json
+  content: |-
+    {
+      "organizationName": "River Cleanup Collective",
+      "contactEmail": "RIVER-TEAM@example.test",
+      "mission": "Organizes riverside cleanups",
+      "causes": ["environment", "community"]
+    }
+order: 2000

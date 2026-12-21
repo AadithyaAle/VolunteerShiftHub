@@ -1,0 +1,8 @@
+$kind: http-request
+name: '15 Search profiles - tag blank (400)'
+url: 'http://localhost:8080/api/profiles/search?tag='
+method: GET
+queryParams:
+  - key: tag
+    value: ''
+order: 15000

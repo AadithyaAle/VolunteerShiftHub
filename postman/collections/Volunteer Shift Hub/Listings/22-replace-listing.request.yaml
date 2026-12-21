@@ -1,0 +1,13 @@
+$kind: http-request
+name: '22 Replace listing 1 - no ownerId (200)'
+url: 'http://localhost:8080/api/listings/1'
+method: PUT
+body:
+  type: json
+  content: |-
+    {
+      "title": "Sunday Riverside Cleanup",
+      "description": "Moved to Sunday morning.",
+      "tags": ["outdoor"]
+    }
+order: 22000

@@ -1,0 +1,14 @@
+$kind: http-request
+name: '08 Replace profile 1 (200)'
+url: 'http://localhost:8080/api/profiles/1'
+method: PUT
+body:
+  type: json
+  content: |-
+    {
+      "organizationName": "River Cleanup Collective",
+      "contactEmail": "river-team@example.test",
+      "mission": "Organizes riverside cleanups and recycling drives",
+      "causes": ["environment", "community"]
+    }
+order: 8000

@@ -1,0 +1,5 @@
+$kind: http-request
+name: '20 Get listing 1 (200)'
+url: 'http://localhost:8080/api/listings/1'
+method: GET
+order: 20000

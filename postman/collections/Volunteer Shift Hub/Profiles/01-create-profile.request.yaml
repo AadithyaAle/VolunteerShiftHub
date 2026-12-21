@@ -1,0 +1,14 @@
+$kind: http-request
+name: '01 Create profile (201)'
+url: 'http://localhost:8080/api/profiles'
+method: POST
+body:
+  type: json
+  content: |-
+    {
+      "organizationName": "River Cleanup Collective",
+      "contactEmail": "river-team@example.test",
+      "mission": "Organizes riverside cleanups",
+      "causes": ["environment", "community"]
+    }
+order: 1000

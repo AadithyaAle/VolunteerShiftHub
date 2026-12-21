@@ -1,0 +1,11 @@
+$kind: http-request
+name: '23 Patch listing 1 - title (200)'
+url: 'http://localhost:8080/api/listings/1'
+method: PATCH
+body:
+  type: json
+  content: |-
+    {
+      "title": "Saturday Riverside Cleanup"
+    }
+order: 23000

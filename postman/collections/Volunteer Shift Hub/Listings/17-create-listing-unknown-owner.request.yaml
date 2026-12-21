@@ -1,0 +1,14 @@
+$kind: http-request
+name: '17 Create listing - unknown owner (404)'
+url: 'http://localhost:8080/api/listings'
+method: POST
+body:
+  type: json
+  content: |-
+    {
+      "ownerId": 999,
+      "title": "Saturday Riverside Cleanup",
+      "description": "Pick up litter along the riverbank. Gloves provided.",
+      "tags": ["outdoor", "environment"]
+    }
+order: 17000

@@ -1,0 +1,14 @@
+$kind: http-request
+name: '16 Create listing (201)'
+url: 'http://localhost:8080/api/listings'
+method: POST
+body:
+  type: json
+  content: |-
+    {
+      "ownerId": 1,
+      "title": "Saturday Riverside Cleanup",
+      "description": "Pick up litter along the riverbank. Gloves provided.",
+      "tags": ["outdoor", "environment"]
+    }
+order: 16000

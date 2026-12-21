@@ -1,0 +1,5 @@
+$kind: http-request
+name: '07 Get profile 999 (404)'
+url: 'http://localhost:8080/api/profiles/999'
+method: GET
+order: 7000

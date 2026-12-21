@@ -1,0 +1,11 @@
+$kind: http-request
+name: '10 Patch profile 1 - mission (200)'
+url: 'http://localhost:8080/api/profiles/1'
+method: PATCH
+body:
+  type: json
+  content: |-
+    {
+      "mission": "Updated mission"
+    }
+order: 10000

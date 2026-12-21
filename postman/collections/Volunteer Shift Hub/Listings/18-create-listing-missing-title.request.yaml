@@ -1,0 +1,13 @@
+$kind: http-request
+name: '18 Create listing - missing title (400)'
+url: 'http://localhost:8080/api/listings'
+method: POST
+body:
+  type: json
+  content: |-
+    {
+      "ownerId": 1,
+      "description": "Pick up litter along the riverbank. Gloves provided.",
+      "tags": ["outdoor", "environment"]
+    }
+order: 18000

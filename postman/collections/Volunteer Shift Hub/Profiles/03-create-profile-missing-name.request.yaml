@@ -1,0 +1,13 @@
+$kind: http-request
+name: '03 Create profile - missing organizationName (400)'
+url: 'http://localhost:8080/api/profiles'
+method: POST
+body:
+  type: json
+  content: |-
+    {
+      "contactEmail": "no-name@example.test",
+      "mission": "Organizes riverside cleanups",
+      "causes": ["environment"]
+    }
+order: 3000
